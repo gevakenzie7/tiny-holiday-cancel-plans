@@ -50,6 +50,7 @@ LINE = (
 def main():
     assert 1 <= len(LINE) <= 140, "entry must fit the 140-character cap"
     assert LINE.startswith("National Cancel Plans Day:"), "name first"
+    assert LINE.endswith("doing nothing."), "ritual lands last"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE)
